@@ -1,0 +1,7 @@
+﻿backend/.env
+backend/__pycache__/
+backend/*.log
+backend/*.err
+frontend/node_modules/
+frontend/dist/
+ui-ux-pro-max.download
